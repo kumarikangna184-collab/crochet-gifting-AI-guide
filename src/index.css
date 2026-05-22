@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Quicksand", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Overriding pink with Luxury Nude Pink and Soft Clay Slate colors */
+  --color-pink-50: #FAF5F2;     /* Milky beige-pink shade */
+  --color-pink-100: #F5E5DC;    /* Soft cream nude */
+  --color-pink-200: #EBCBC4;    /* Tender nude-pink */
+  --color-pink-300: #DFC1B7;    /* Elegant dusty nude */
+  --color-pink-400: #D29F91;    /* Saturated nude pink */
+  --color-pink-500: #C28271;    /* Luxury Signature Nude Pink */
+  --color-pink-600: #A86555;    /* Deep rose clay */
+  --color-pink-700: #8E4C3D;    /* Terracotta Bark */
+  --color-pink-800: #6B3428;
+  --color-pink-900: #4B2017;
+}
+
+/* Base style enhancements */
+body {
+  font-family: var(--font-sans);
+  background-color: #FAF6F0; /* Cozy Warm Oat Beige Cream */
+  color: #4A4543; /* Soft Earth Slate */
+}
+
+/* Custom soft pastels & animations */
+.bg-cream { background-color: #FAF6F0; } /* Matches body cozy linen */
+.bg-pastel-pink { background-color: #FDF7F5; }
+.bg-pastel-lavender { background-color: #FAF4F0; }
+.bg-pastel-sage { background-color: #F2EEEC; }
+.bg-cozy-oat { background-color: #FAF6F0; }
+
+/* Custom scrollbars for clean Pinterest feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #E4E4E7;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4D4D8;
+}

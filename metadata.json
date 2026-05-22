@@ -1,0 +1,6 @@
+{
+  "name": "Crochet Gifting AI Guide",
+  "description": "Personalized crochet gift recommendation guide and custom-builder assistant for every age, occasion, relationship, and aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
